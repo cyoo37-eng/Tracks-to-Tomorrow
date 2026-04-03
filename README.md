@@ -4,12 +4,9 @@
 
 An interactive, scroll-driven narrative map tracing the construction of Sound Transit's Link Light Rail system, its role in catalyzing transit-oriented development (TOD), and the housing growth — and displacement pressures — that have followed in its wake.
 
-**Live site:** https://margaretjou.github.io/Seattle-Housing-Storymap/
+**Live site:** https://cyoo37-eng.github.io/Tracks-to-Tomorrow/
 
 ---
-
-## AI Disclosure
-AI was used in this project for debugging. AI was not used to write or complete any components where AI use is prohibited. All debugging related code and decisions can be explained. 
 
 ## About the Project
 
